@@ -1,0 +1,44 @@
+# Python virtual envs
+.venv/
+venv/
+ENV/
+env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Pytest
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment variables / secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data, indexes and large files
+/storage/faiss_index/
+!/storage/.gitkeep
+/storage/faiss_index/index.faiss
+/storage/faiss_index/index.pkl
+/data/pdfs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Others
+*.sqlite3
+*.log
